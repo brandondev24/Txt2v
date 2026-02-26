@@ -12,6 +12,8 @@ tags:
 ## Take it easy 😱
 Okay, I'll go harder 🤤
 
+### (Download links at the end of this page)
+
 <video width="200px" loop autoplay muted src="https://huggingface.co/Aisha-AI-Official/wan2.2-rough-sex-doggy-style/resolve/main/preview_1.mp4"></video>
 ```
 The scene start with a woman posing, then the scene cut to a side view in bedroom interior, one african black man and the same woman in a bed.
@@ -55,7 +57,9 @@ The woman is naked. She turns her head and looks back, her expression is of desp
 _Note that the trigger word wasn't there_
 
 High Noise LoRA Scale: Start with 1.0, but if you want rougher, up to 1.5
+
 Low Noise LoRA Scale: 1.0
+
 Shift: 4
 
 ## T2V:
