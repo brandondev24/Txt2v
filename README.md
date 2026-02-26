@@ -12,6 +12,28 @@ tags:
 ## Take it easy 😱
 Okay, I'll go harder 🤤
 
+<video width="200px" loop autoplay muted src="https://huggingface.co/Aisha-AI-Official/wan2.2-rough-sex-doggy-style/resolve/main/preview_1.mp4"></video>
+```
+The scene start with a woman posing, then the scene cut to a side view in bedroom interior, one african black man and the same woman in a bed.
+The bed is black with some pillows.
+The black man is naked. He is on the bed behind the woman, holding her waist with one hand and pulling her hair. His hard penis is inserted into her vagina.
+The woman is naked. She turns her head and looks back, her expression is of desperate, and her buttocks are flushed.
+```
+<video width="200px" loop autoplay muted src="https://huggingface.co/Aisha-AI-Official/wan2.2-rough-sex-doggy-style/resolve/main/preview_2.mp4"></video>
+```
+The scene start with a woman posing, then the scene cut to a side view in bedroom interior, one african black man and the same woman in a bed.
+The bed is black with some pillows.
+The black man is naked. He is on the bed behind the woman, holding her waist with one hand. His hard penis is inserted into her vagina.
+The woman is naked. She turns her head and looks back, her expression is of desperate, and her buttocks are flushed.
+```
+<video width="200px" loop autoplay muted src="https://huggingface.co/Aisha-AI-Official/wan2.2-rough-sex-doggy-style/resolve/main/preview_3.mp4"></video>
+```
+The scene start with a woman posing, then the scene cut to a side view in bedroom interior, one african black man and the same woman in a bed.
+The bed is black with some pillows.
+The black man is naked. He is on the bed behind the woman, holding her waist with one hand. His hard penis is inserted into her vagina.
+The woman is naked. She turns her head and looks back, her expression is of desperate, and her buttocks are flushed.
+```
+
 ## Training
 - 170 steps on high noise
 - 1 edited video (80 frames)
