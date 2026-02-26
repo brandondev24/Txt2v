@@ -1,3 +1,12 @@
+---
+base_model:
+- Wan-AI/Wan2.2-T2V-A14B-Diffusers
+- Wan-AI/Wan2.2-I2V-A14B-Diffusers
+pipeline_tag: image-text-to-video
+tags:
+- lora
+- nsfw
+---
 # Rough sex (Doggy-style) [Real]
 
 ## Take it easy 😱
@@ -11,7 +20,6 @@ Okay, I'll go harder 🤤
 
 ## Usage (Low noise)
 This LoRA was trained only on High Noise, which means you'll have to use some Low Noise that knows what a penis is
-
 (I used the Low Noise from DR34ML4Y v2).
 
 ## I2V:
@@ -48,6 +56,10 @@ Negative effects:
 2. High chance of not responding to different prompts
 3. High chance of forcing the original characters of the training video
 Training only the High Noise reduces this chance, but it can force things that are VERY similar, like the same hair length, same color, etc.
+
+## Download
+[Download High Noise LoRA](https://huggingface.co/Aisha-AI-Official/wan2.2-rough-sex-doggy-style/resolve/main/rough_sex_doggy_000000170_high_noise.safetensors)
+[Download Low Noise LoRA](https://huggingface.co/Aisha-AI-Official/backups/resolve/main/DR34ML4Y_I2V_14B_LOW_V2.safetensors)
 
 ## Help me creating more
 If you want to help me continue making LoRAs, or if you want me to make a LoRA for you, buy 5000 PlayCoins at [Aisha-AI](https://beta.aisha-ai.com) and transfer them to my account (account number 2).
